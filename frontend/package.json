@@ -1,0 +1,9 @@
+{
+  "name": "resolve-help-desk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite --configLoader native", "build": "vite build --configLoader native"},
+  "dependencies": {"react": "19.1.0", "react-dom": "19.1.0"},
+  "devDependencies": {"vite": "6.3.6"}
+}
